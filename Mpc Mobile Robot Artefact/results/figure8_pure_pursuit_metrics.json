@@ -1,0 +1,10 @@
+{
+  "controller": "pure_pursuit",
+  "rms_error": 1.8957358239955633,
+  "max_error": 3.422596002841482,
+  "mean_compute_time": 6.910552734031749e-06,
+  "p95_compute_time": 1.2170003901701411e-05,
+  "control_smoothness": 0.5386130191828532,
+  "success_rate": 1.0,
+  "scenario": "figure8"
+}

@@ -1,0 +1,10 @@
+{
+  "controller": "mpc",
+  "rms_error": 0.12476511838324614,
+  "max_error": 0.6403124237432849,
+  "mean_compute_time": 0.003080229648305852,
+  "p95_compute_time": 0.00404672000586288,
+  "control_smoothness": 1.3826573923790317,
+  "success_rate": 1.0,
+  "scenario": "straight"
+}
